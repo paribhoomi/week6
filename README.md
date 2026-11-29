@@ -1,4 +1,3 @@
-```markdown
 ### 🌤️ Skyline — React Weather App
 
 A responsive and accessible weather application built with `React` and `Vite`. `Skyline` provides current weather conditions, hourly forecasts, and daily forecasts with city search, unit conversion, responsive layouts, and resilient API handling.
@@ -44,7 +43,7 @@ The application uses the `Open-Meteo` API and does not require an API key.
 
 ### 🏗️ Project Architecture
 
-```text
+
 src/
 ├── api/
 │   ├── http.js              # Fetch wrapper, timeout, retry, cache
