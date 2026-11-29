@@ -43,7 +43,7 @@ The application uses the `Open-Meteo` API and does not require an API key.
 
 ### 🏗️ Project Architecture
 
-
+```text
 src/
 ├── api/
 │   ├── http.js              # Fetch wrapper, timeout, retry, cache
