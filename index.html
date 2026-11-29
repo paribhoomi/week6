@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Skyline: a 7-day weather forecast powered by Open-Meteo." />
+    <meta name="theme-color" content="#eef2f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1a22" media="(prefers-color-scheme: dark)" />
+    <title>Skyline Weather</title>
+    <!-- Open the connections to the API hosts while the JS bundle is still downloading. -->
+    <link rel="preconnect" href="https://api.open-meteo.com" crossorigin />
+    <link rel="dns-prefetch" href="https://geocoding-api.open-meteo.com" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Skyline needs JavaScript to load the forecast.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
